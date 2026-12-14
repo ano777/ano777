@@ -12,7 +12,7 @@ Building on the Salesforce platform — governor-limit-safe Apex, clean LWC, and
  
 ---
  
-## 🚀 About Me
+## 🚀 About Me 
 
 - ⚡ **Salesforce Developer** — building on Sales Cloud, Service Cloud, Marketing Cloud and Data Cloud
 - 🧩 Write **Apex** triggers, service classes and Batch/Queueable jobs on bulkified, governor-limit-safe patterns, paired with custom **Lightning Web Components**
